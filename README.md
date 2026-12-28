@@ -23,7 +23,7 @@
 <br>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,opencv,tensorflow,python,c,cpp,java,anaconda,linux,ubuntu,vscode,clion,pycharm,docker&perline=5" /><br>
+    <img src="https://skillicons.dev/icons?i=git,opencv,tensorflow,python,c,cpp,java,go,docker&perline=5" /><br>
   </a>
 <hr>
 
